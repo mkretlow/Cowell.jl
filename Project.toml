@@ -1,0 +1,17 @@
+name = "Cowell"
+uuid = "e7ca0505-f6d5-4c52-8504-62c603fac9a3"
+version = "0.1.0"
+authors = ["Mike Kretlow <mike@kretlow.de>"]
+
+[compat]
+julia = "1.10"
+StaticArrays = "1"
+
+[extras]
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["LinearAlgebra", "Random", "StaticArrays", "Test"]
